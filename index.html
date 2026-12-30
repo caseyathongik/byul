@@ -60,18 +60,17 @@ h1{font-size:clamp(150px,21vw,300px);font-weight:800;line-height:1.1;margin-left
 
 <style>
 #about{padding:clamp(24px,5vw,64px) max(4vw,20px) clamp(64px,8vw,110px)}
-dl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(12px,2.2vw,28px)}
+dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,2.2vw,28px)}
 dl div{display:flex;flex-direction:column-reverse;justify-content:center;align-items:center;gap:6px;background:#1c1c1c;padding:clamp(36px,5.5vw,76px) 8px}
 dd{font-size:clamp(34px,4.6vw,62px);font-weight:700;line-height:1.2}
 dt{font-size:clamp(15px,1.5vw,19px);font-weight:500}
-@media(max-width:700px){dl{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){dl div{padding-inline:4px}dd{font-size:30px}}
 </style>
 <section class="dark" id="about">
   <dl class="in">
     <div><dt>이름의 뜻</dt><dd>Star</dd></div>
     <div><dt>추정 나이</dt><dd>7살</dd></div>
     <div><dt>성별</dt><dd>수컷</dd></div>
-    <div><dt>지금은</dt><dd>입양 완료</dd></div>
   </dl>
 </section>
 
