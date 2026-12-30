@@ -14,10 +14,9 @@
 :root{--font:"Hahmlet","Nanum Myeongjo","Apple SD Gothic Neo","Malgun Gothic",serif}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth}
-body{margin:0;background:#000;color:#fff;font:17px/1.75 var(--font);word-break:keep-all;overflow-x:clip}
+body{margin:0;background:#fff;color:#000;font:17px/1.75 var(--font);word-break:keep-all;overflow-x:clip}
 section,footer{padding:clamp(64px,10vw,136px) max(5vw,20px)}
 .in{max-width:1180px;margin:auto}
-.w{background:#fff;color:#000}
 h1,h2,p,dl,dd,figure{margin:0}
 h2{font-size:clamp(32px,5vw,52px);line-height:1.2;font-weight:700}
 a{color:inherit;text-underline-offset:5px}
@@ -32,7 +31,7 @@ a:focus-visible{outline:2px solid;outline-offset:4px}
 nav{position:absolute;z-index:1;top:0;right:max(5vw,20px);display:flex;gap:28px}
 nav a{display:flex;align-items:center;min-height:64px;text-decoration:none}
 nav a:hover{text-decoration:underline}
-.hero img{display:block;width:max(50vw,62svh,350px);height:100svh;min-height:560px;object-fit:cover;object-position:0 0}
+.hero img{display:block;width:max(50vw,62svh,350px);height:100svh;min-height:560px;object-fit:cover;object-position:0 0;-webkit-mask:linear-gradient(#000 70%,#0000);mask:linear-gradient(#000 70%,#0000)}
 .name{position:absolute;left:53vw;bottom:6vh}
 h1{font-size:clamp(150px,29vw,420px);line-height:1.25;font-weight:700;margin-left:-.06em}
 .name p{font-size:clamp(20px,2.4vw,30px);line-height:1.5}
@@ -58,7 +57,7 @@ dl div{padding-top:20px}
 dd{font-size:clamp(34px,5.6vw,72px);font-weight:700;line-height:1.2}
 @media(max-width:700px){.sky{order:1;width:min(100%,320px);margin:auto}dl{order:2}.story,dl{grid-template-columns:minmax(0,1fr)}dl div{display:flex;justify-content:space-between;align-items:baseline;padding:14px 0;border-bottom:1px solid}}
 </style>
-<section class="w" id="story">
+<section id="story">
   <div class="in story">
     <svg class="sky" viewBox="120 60 480 590" role="img" aria-label="앉아 있는 고양이 모양의 별자리">
         <path fill="none" stroke="#000" stroke-width="1.4" stroke-linejoin="round" d="M190 90L235 146L290 85L318 185L322 255L398 365L440 490L425 622L540 612L582 530L540 455M425 622L200 622L218 490L200 355L196 262L150 218L172 160L190 90M322 622L308 535L350 470"/>
@@ -80,31 +79,32 @@ dd{font-size:clamp(34px,5.6vw,72px);font-weight:700;line-height:1.2}
 
 <style>
 .grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(10px,1.4vw,20px);margin-top:clamp(32px,5vw,64px)}
-figure{grid-column:span 2;aspect-ratio:4/5;border:1px solid #fff;display:grid;place-content:center;justify-items:center;gap:10px;overflow:hidden}
+figure{grid-column:span 2;aspect-ratio:4/5;border:1px solid;display:grid;place-content:center;justify-items:center;gap:10px;overflow:hidden}
 figure:nth-child(1){grid-column:span 4;aspect-ratio:auto}
 figure:nth-child(6){grid-column:span 4;aspect-ratio:auto}
 figure:has(img){border:0;display:block}
 figure img{display:block;width:100%;height:100%;object-fit:cover;filter:grayscale(1)}
 figure svg{width:44px}
 @media(max-width:700px){figure{grid-column:span 3}figure:nth-child(1),figure:nth-child(6),figure:nth-child(7){grid-column:1/-1;aspect-ratio:4/3}}
+#photos{padding-top:0}
 </style>
 <section id="photos">
   <div class="in">
     <h2>별의 사진</h2>
     <!-- 사진 넣기: <figure> 안의 내용을 <img src="photos/파일이름.jpg" alt="사진 설명"> 으로 바꾸기. 흑백은 자동 -->
     <div class="grid">
-      <figure><svg viewBox="-12 -12 24 24" fill="#fff" aria-hidden="true"><path d="M0-10Q1-1 10 0Q1 1 0 10Q-1 1-10 0Q-1-1 0-10Z"/></svg>사진 자리</figure>
-      <figure><svg viewBox="-12 -12 24 24" fill="#fff" aria-hidden="true"><path d="M0-10Q1-1 10 0Q1 1 0 10Q-1 1-10 0Q-1-1 0-10Z"/></svg>사진 자리</figure>
-      <figure><svg viewBox="-12 -12 24 24" fill="#fff" aria-hidden="true"><path d="M0-10Q1-1 10 0Q1 1 0 10Q-1 1-10 0Q-1-1 0-10Z"/></svg>사진 자리</figure>
-      <figure><svg viewBox="-12 -12 24 24" fill="#fff" aria-hidden="true"><path d="M0-10Q1-1 10 0Q1 1 0 10Q-1 1-10 0Q-1-1 0-10Z"/></svg>사진 자리</figure>
-      <figure><svg viewBox="-12 -12 24 24" fill="#fff" aria-hidden="true"><path d="M0-10Q1-1 10 0Q1 1 0 10Q-1 1-10 0Q-1-1 0-10Z"/></svg>사진 자리</figure>
-      <figure><svg viewBox="-12 -12 24 24" fill="#fff" aria-hidden="true"><path d="M0-10Q1-1 10 0Q1 1 0 10Q-1 1-10 0Q-1-1 0-10Z"/></svg>사진 자리</figure>
-      <figure><svg viewBox="-12 -12 24 24" fill="#fff" aria-hidden="true"><path d="M0-10Q1-1 10 0Q1 1 0 10Q-1 1-10 0Q-1-1 0-10Z"/></svg>사진 자리</figure>
+      <figure><svg viewBox="-12 -12 24 24" aria-hidden="true"><path d="M0-10Q1-1 10 0Q1 1 0 10Q-1 1-10 0Q-1-1 0-10Z"/></svg>사진 자리</figure>
+      <figure><svg viewBox="-12 -12 24 24" aria-hidden="true"><path d="M0-10Q1-1 10 0Q1 1 0 10Q-1 1-10 0Q-1-1 0-10Z"/></svg>사진 자리</figure>
+      <figure><svg viewBox="-12 -12 24 24" aria-hidden="true"><path d="M0-10Q1-1 10 0Q1 1 0 10Q-1 1-10 0Q-1-1 0-10Z"/></svg>사진 자리</figure>
+      <figure><svg viewBox="-12 -12 24 24" aria-hidden="true"><path d="M0-10Q1-1 10 0Q1 1 0 10Q-1 1-10 0Q-1-1 0-10Z"/></svg>사진 자리</figure>
+      <figure><svg viewBox="-12 -12 24 24" aria-hidden="true"><path d="M0-10Q1-1 10 0Q1 1 0 10Q-1 1-10 0Q-1-1 0-10Z"/></svg>사진 자리</figure>
+      <figure><svg viewBox="-12 -12 24 24" aria-hidden="true"><path d="M0-10Q1-1 10 0Q1 1 0 10Q-1 1-10 0Q-1-1 0-10Z"/></svg>사진 자리</figure>
+      <figure><svg viewBox="-12 -12 24 24" aria-hidden="true"><path d="M0-10Q1-1 10 0Q1 1 0 10Q-1 1-10 0Q-1-1 0-10Z"/></svg>사진 자리</figure>
     </div>
   </div>
 </section>
 
-<footer class="w" style="padding-block:40px">
+<footer style="padding-block:40px;background:#000;color:#fff">
   <div class="in" style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px"><span>별 byul</span><a href="#">맨 위로</a></div>
 </footer>
 
